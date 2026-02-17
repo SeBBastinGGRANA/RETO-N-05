@@ -1,0 +1,561 @@
+/* ==================== RESET Y VARIABLES ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #4A90E2;
+    --secondary-color: #50C878;
+    --accent-color: #FF6B6B;
+    --dark: #2C3E50;
+    --light: #ECF0F1;
+    --instagram-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    --twitter-blue: #1DA1F2;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==================== ESLOGAN SECTION ==================== */
+.eslogan-section {
+    margin-bottom: 40px;
+    animation: fadeInDown 1s ease-out;
+}
+
+.eslogan-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.eslogan-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--instagram-gradient);
+}
+
+.eslogan-title {
+    color: var(--dark);
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.eslogan-main h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.eslogan-subtitle {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+/* ==================== SECTION TITLES ==================== */
+.section-title {
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 40px 0 20px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ==================== INSTAGRAM POST ==================== */
+.instagram-section {
+    animation: fadeInUp 1s ease-out 0.2s backwards;
+}
+
+.instagram-post {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.instagram-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #efefef;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--instagram-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+}
+
+.profile-icon {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.username {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.more-options {
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--dark);
+}
+
+.instagram-image {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    aspect-ratio: 4/5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-content {
+    text-align: center;
+    color: white;
+    padding: 40px;
+    z-index: 2;
+}
+
+.anniversary-badge {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    display: inline-block;
+    border: 3px solid white;
+    animation: pulse 2s infinite;
+}
+
+.image-content h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.image-text {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+.timeline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.year {
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: white;
+    color: var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+.label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.timeline-line {
+    width: 80px;
+    height: 3px;
+    background: white;
+    position: relative;
+}
+
+.instagram-actions {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 1px solid #efefef;
+}
+
+.left-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.action-icon {
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.action-icon:hover {
+    transform: scale(1.2);
+}
+
+.instagram-caption {
+    padding: 15px;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.hashtags {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+/* ==================== TWITTER POSTS ==================== */
+.twitter-section {
+    animation: fadeInUp 1s ease-out 0.4s backwards;
+}
+
+.twitter-post {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.twitter-post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.twitter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.twitter-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.twitter-pic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--twitter-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.twitter-user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.twitter-name {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.twitter-handle {
+    color: #657786;
+    font-size: 0.9rem;
+}
+
+.twitter-time {
+    color: #657786;
+    font-size: 0.9rem;
+}
+
+.twitter-content {
+    margin-bottom: 15px;
+}
+
+.post-number {
+    background: var(--accent-color);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.twitter-text {
+    color: var(--dark);
+    font-size: 1rem;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.twitter-stats {
+    display: flex;
+    gap: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #efefef;
+    color: #657786;
+    font-size: 0.9rem;
+}
+
+.twitter-stats span {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.twitter-stats span:hover {
+    color: var(--twitter-blue);
+}
+
+/* ==================== CTA SECTION ==================== */
+.cta-section {
+    text-align: center;
+    margin: 40px 0;
+    animation: fadeInUp 1s ease-out 0.6s backwards;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.cta-button:active {
+    transform: translateY(0);
+}
+
+/* ==================== MODAL ==================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 600px;
+    position: relative;
+    animation: slideDown 0.4s;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close:hover {
+    color: var(--dark);
+}
+
+.modal-content h2 {
+    color: var(--dark);
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stat-card h3 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .eslogan-main h2 {
+        font-size: 1.8rem;
+    }
+
+    .eslogan-subtitle {
+        font-size: 1rem;
+    }
+
+    .image-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .anniversary-badge {
+        font-size: 1.4rem;
+        padding: 10px 20px;
+    }
+
+    .modal-content {
+        margin: 20% auto;
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
